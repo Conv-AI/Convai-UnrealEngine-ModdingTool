@@ -7,7 +7,8 @@
             "5_5": "v23_clang-18.1.0-rockylinux8",
             "5_6": "v25_clang-18.1.0-rockylinux8",
             "5_7": "v26_clang-20.1.8-rockylinux8",
-            "5_8": "v26_clang-20.1.8-rockylinux8"
+            "5_8": "v26_clang-20.1.8-rockylinux8",
+            "5_9": "v26_clang-20.1.8-rockylinux8"
         },
         "toolchain_download_urls": {
             "v23_clang-18.1.0-rockylinux8": "https://cdn.unrealengine.com/CrossToolchain_Linux/v23_clang-18.1.0-rockylinux8.exe",
@@ -35,12 +36,12 @@
             "asset_patterns": [".zip", "plugin", "unreal", "ue"],
             "post_process": false,
             "cloud_avatars": {
-                "sha256": "71cbe7bdfc97d8ba325721d5c7ba95de304356817a3fbf26f5bff82a79b96451",
-                "engine_versions": ["5.8"],
+                "sha256": "f93f47bf5d4c29c79aa772a7e3f263f2259378842d2b3936739fac0ae4899600",
+                "engine_versions": ["5.8", "5.9"],
                 "protocol": "CONVAIHTTP-transfer-v3"
             },
             "override": {
-                "version": "staging-v1.2.0",
+                "version": "staging-v1.2.1",
                 "asset": "Convai-UnrealEngine-HTTP.zip"
             }
         },
